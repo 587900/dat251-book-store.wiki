@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fkindlepreneur.com%2Fbook-memes%2F&psig=AOvVaw38Q1xkltFpgrhD83EAFn9d&ust=1712406957739000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNjgnZWLq4UDFQAAAAAdAAAAABAI)
+![kbkwaeofk](https://heyreader.me/wp-content/uploads/2022/07/july-memes-1.jpg)
